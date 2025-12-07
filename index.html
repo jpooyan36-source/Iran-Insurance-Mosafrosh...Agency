@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>بیمه ایران — نمایندگی مسفروش</title>
+<style>
+  :root{
+    --green:#055d2b;
+    --dark:#033a1a;
+    --muted:#586a63;
+    --card:#ffffff;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:Tahoma, sans-serif;background:#f6f7f8;color:#222;line-height:1.6}
+  /* ---Floating logo (desktop only)--- */
+  .floating-logo{
+    position:fixed; top:12px; left:12px;
+    width:78px; height:78px; z-index:999;
+    background:url('https://upload.wikimedia.org/wikipedia/commons/c/c8/Iran_insurance_logo.svg') no-repeat center/contain;
+    border-radius:10px;
+    box-shadow:0 6px 18px rgba(0,0,0,0.12);
+  }
+  @media (max-width:750px){ .floating-logo{display:none} }
+
+  /* --- Header --- */
+  header{background:linear-gradient(180deg,var(--green),var(--dark)); color:#fff; padding:22px 16px; position:relative; display:flex; justify-content:center; align-items:center}
+  .header-inner{max-width:1000px; width:100%; display:flex; align-items:center; justify-content:center; gap:14px; position:relative}
+  /* logo next to title on the RIGHT (for RTL) */
+  .title-row{display:flex; align-items:center; gap:14px; justify-content:center}
+  .site-title{font-size:20px;font-weight:700; text-align:center; margin:0}
+  .brand-logo{width:84px; height:84px; background:url('https://upload.wikimedia.org/wikipedia/commons/c/c8/Iran_insurance_logo.svg') no-repeat center/contain; border-radius:8px; flex:0 0 84px; box-shadow:0 6px 14px rgba(0,0,0,0.12)}
+  /* ensure logo visually on the right in RTL */
+  .title-row .brand-logo{order:2}
+  .title-row h1{order:1}
+
+  /* --- Nav --- */
+  nav{background:var(--green); padding:10px; text-align:center}
+  nav a{color:#fff; text-decoration:none; font-weight:700; padding:10px 14px; display:inline-block}
+
+  /* --- Container & sections --- */
+  .container{max-width:1000px;margin:20px auto;padding:16px}
+  .card{background:var(--card); border-radius:12px; padding:18px; box-shadow:0 8px 28px rgba(10,10,10,0.04); margin-bottom:18px; border-right:6px solid var(--green)}
+  h2{color:var(--green); margin-top:0}
+  ul{margin:8px 0 0 18px; color:var(--muted)}
+
+  /* --- FAQ --- */
+  .faq button{width:100%; text-align:right; background:var(--green); color:#fff; border:0; padding:12px; border-radius:8px; cursor:pointer; font-weight:700; margin-top:8px}
+  .answer{display:none; background:#eaf7ef; padding:12px; border-radius:8px; margin-top:6px; color:#19422a}
+
+  /* --- Contact --- */
+  .contact .big{font-size:18px; font-weight:800; color:var(--dark)}
+  .contact p{margin:6px 0}
+  .contact .tag{display:inline-block; background:#f0faf4; color:var(--green); padding:6px 10px; border-radius:6px; font-weight:700; margin-top:8px}
+
+  /* responsive adjustments */
+  @media (max-width:720px){
+    .header-inner{flex-direction:column; gap:8px}
+    .brand-logo{width:64px;height:64px}
+    .site-title{font-size:18px}
+    .container{padding:12px}
+  }
+</style>
+</head>
+<body>
+
+<!-- floating logo (desktop only) -->
+<div class="floating-logo" aria-hidden="true"></div>
+
+<header>
+  <div class="header-inner">
+    <div class="title-row">
+      <h1 class="site-title">نمایندگی بیمه ایران — مسفروش</h1>
+      <div class="brand-logo" aria-hidden="true"></div>
+    </div>
+  </div>
+</header>
+
+<nav><a href="#benefits">مزایا</a><a href="#faq">سوالات</a><a href="#contact">تماس</a></nav>
+
+<main class="container">
+  <section class="card" id="intro">
+    <h2>آرامش امروز، تضمینِ آینده</h2>
+    <p>مشاوره تخصصی بیمه عمر از نمایندگی رسمی بیمه ایران. صدور و پیگیری بیمه‌نامه به صورت حضوری انجام می‌شود. برای تعیین وقت تماس بگیرید.</p>
+  </section>
+
+  <section class="card" id="benefits">
+    <h2>مزایای بیمه عمر</h2>
+    <ul>
+      <li>وام بدون ضامن از اندوخته بیمه</li>
+      <li>پوشش بیماری‌های خاص و از کارافتادگی</li>
+      <li>پرداخت سرمایه به ذی‌نفعان در صورت فوت</li>
+      <li>معافیت مالیاتی در چارچوب قوانین</li>
+      <li>امکان برنامه‌ریزی و پس‌انداز بلندمدت</li>
+    </ul>
+  </section>
+
+  <section class="card faq" id="faq">
+    <h2>سوالات پر تکرار</h2>
+
+    <button onclick="toggleAnswer('q1')">بیمه عمر از چه سنی امکان‌پذیر است؟</button>
+    <div id="q1" class="answer">صدور اغلب پلن‌ها از بدو تولد تا ۷۰ سال امکان‌پذیر است؛ برای شرایط دقیق‌تر تماس بگیرید.</div>
+
+    <button onclick="toggleAnswer('q2')">آیا می‌توان مبلغ را تغییر داد؟</button>
+    <div id="q2" class="answer">بله؛ معمولاً امکان افزایش یا کاهش حق‌بیمه با توافق وجود دارد.</div>
+
+    <button onclick="toggleAnswer('q3')">آیا امکان دریافت وام وجود دارد؟</button>
+    <div id="q3" class="answer">بله؛ بستگی به اندوخته و مدت قرارداد دارد؛ شرایط در دفتر توضیح داده می‌شود.</div>
+
+  </section>
+
+  <section class="card contact" id="contact">
+    <h2>تماس با ما</h2>
+    <p class="big">۰۹۱۳۴۷۲۷۲۳۸</p>
+    <p><strong>اینستاگرام:</strong> BIMEIRANM@</p>
+    <p><strong>آدرس:</strong> کاشان — خیابان رجایی — پاساژ نجفی‌زاده</p>
+  </section>
+</main>
+
+<footer style="text-align:center;padding:22px;background:#033a1a;color:#fff">نمایندگی رسمی بیمه ایران — مسفروش</footer>
+
+<script>
+function toggleAnswer(id){
+  const el = document.getElementById(id);
+  if(!el) return;
+  el.style.display = (el.style.display === 'block') ? 'none' : 'block';
+}
+</script>
+</body>
+</html>
